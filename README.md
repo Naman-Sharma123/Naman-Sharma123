@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Naman%20Sharma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=20" width="100%" alt="header" />
 
-<a href="https://git.io/typing-svg">
+<a href="(https://linkedin.com/in/naman-sharma-09a32924b/)">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=700&lines=Building+scalable+full+stack+applications;React+%7C+Next.js+%7C+Node.js+%7C+FastAPI;PostgreSQL+%7C+Redis+%7C+REST+APIs;Solving+problems+with+DSA+in+Java;Exploring+Generative+AI+%26+real-world+projects;Open+to+work+%E2%80%94+Remote+%2F+Delhi+NCR" alt="Typing SVG" />
 </a>
 
