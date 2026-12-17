@@ -22,7 +22,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Developer** with hands-on experience building responsive, production-style web apps. My strength is the **frontend (React, Next.js, JavaScript)**, and I'm steadily growing on the **backend (Node.js, FastAPI, PostgreSQL, Redis)**.
+I'm a **Software Developer** with hands-on experience building responsive, production-style web apps. My strength is the **frontend (React, Next.js, JavaScript)**, and I'm steadily growing on the **backend (Node.js, FastAPI, PostgreSQL, Redis)**.
 
 ```js
 const naman = {
