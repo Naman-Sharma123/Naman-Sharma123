@@ -1,11 +1,11 @@
 <div align="center">
 
 <a href="mailto:namansh7022@gmail.com">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Naman%20Sharma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=20" width="100%" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Naman%20Sharma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" alt="Naman Sharma" />
 </a>
 
 <a href="mailto:namansh7022@gmail.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=700&lines=Building+scalable+full+stack+applications;React+%7C+Next.js+%7C+Node.js+%7C+FastAPI;PostgreSQL+%7C+Redis+%7C+REST+APIs;Solving+problems+with+DSA+in+Java;Exploring+Generative+AI+%26+real-world+projects;Open+to+work+%E2%80%94+Remote+%2F+Delhi+NCR" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=700&lines=Building+scalable+full+stack+applications;Exploring+Generative+AI" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -22,16 +22,12 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Developer** who enjoys building things for the web, figuring out how things work, and turning ideas into real products. I like being involved in the entire process, from designing the UI to making things work behind the scenes**.
+I'm a **Software Developer** who enjoys building things for the web, figuring out how things work, and turning ideas into real products. I like being involved in the entire process, from designing the UI to making things work behind the scenes.
 
 ```js
-const naman = {
-  role: "Full Stack Developer",
-  stack: ["React", "Next.js", "Node.js", "FastAPI"],
-  databases: ["PostgreSQL", "MySQL", "Redis"],
-  based: "Delhi NCR, India 🇮🇳",
-  funFact: "I design in Figma before I code 🎨",
-};
+Always curious, always learning, and usually working on something new.
+
+DESIGN. DEVELOP. DEBUG. REPEAT. 
 ```
 
 ### 🎯 What I'm up to
@@ -46,12 +42,10 @@ const naman = {
 </div>
 
 ```bash
-naman@dev:~$ cat goals.md
+currently      →  Building full-stack products & exploring AI-powered applications 
+interested in  →  Turning ideas into real-world products, clean UI & problem solving
+open to        →  Full Stack / Software Developer opportunities 
 
-  looking for   →  Full Stack / React Developer role (remote or Delhi NCR) 🟢
-  ask me about  →  React, Figma-to-code, REST APIs, getting started with full stack
-
-naman@dev:~$ _
 ```
 
 ## 🛠️ Tech Stack
