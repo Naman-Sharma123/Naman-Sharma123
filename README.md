@@ -30,7 +30,7 @@ const naman = {
   stack: ["React", "Next.js", "Node.js", "FastAPI"],
   databases: ["PostgreSQL", "MySQL", "Redis"],
   based: "Delhi NCR, India 🇮🇳",
-  funFact: "I design in Figma before I code in React 🎨",
+  funFact: "I design in Figma before I code 🎨",
 };
 ```
 
